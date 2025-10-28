@@ -1,5 +1,7 @@
-# NokiaHackathon
-
+# Project
+#overall Architecture
+| ![](docs/excalidraw.png) 
+  
 ## Running on Android (using ADB & Android Studio)
 
 1. Install Android Studio:
